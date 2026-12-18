@@ -107,7 +107,7 @@ app/
 
 1. **Clone the Repository**
    ```bash
-   git clone https://github.com/yourusername/ai-product-strategy-workspace.git
+   git clone https://github.com/mayankbhojwani/ai-product-strategy-workspace.git
    cd ai-product-strategy-workspace
    ```
 
